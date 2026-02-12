@@ -22,12 +22,20 @@ The included code is divided into two parts:
 
 ---
 
-To represent the different parts of the song, I used a MIDI file that I pulled off of a sheet music website and parsed it using a MIDI 3rd Party Python Library. I then plotted it based on note type, volume, time it was played, duration, etc. This resulted in the following plots:
+To represent the different parts of the song, I used a MIDI file that I pulled off of a sheet music website and parsed it using a MIDI 3rd Party Python Library. I then plotted it based on note type, volume, time it was played, duration, etc. Most importantly, I plotted it based on note and what color that "activated" in my brain. this resulted in the following plots:
 
 <img width="1080" height="1080" alt="Can_You_See_The_Data" src="https://github.com/user-attachments/assets/5a0f9c75-46eb-4e70-9373-7a0e80af873c" />
 ![Can_You_See_The_Data_Submission](https://github.com/user-attachments/assets/bb85ef75-8636-415a-94f9-863df78444a5)
 
 
+
+# Result:
+---
+Pretty good, honestly! Some of the colors that I used were a little too bold, but it did seem to line up with a lot of the color palattes that I looked up for the Oppenheimer movie. In the future, I'd like to use a GLSL shader to make an animation of the song, and to change the colors based on further dimensions like how notes are used in chords (as notes' colors changes based on what chord, what part of the chord they play, etc.) and what type of instrument is playing said note.
+
+
+# Appendix:
+---
 
 Contest Link (for further information): (https://www.hajim.rochester.edu/art-of-science/index.php) 
 
